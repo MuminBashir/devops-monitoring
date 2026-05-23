@@ -97,9 +97,9 @@ sudo apt install -y python3 python3-venv
 # Clone the project repository
 mkdir -p /tmp/project
 cd /tmp/project
-echo "Cloning devops_monitoring repository..."
-git clone https://github.com/muminbashir/devops_monitoring.git
-cd devops_monitoring
+echo "Cloning devops-monitoring repository..."
+git clone https://github.com/muminbashir/devops-monitoring.git
+cd devops-monitoring
 git checkout main
 
 # Move titan to /opt and set up virtual environment
@@ -153,8 +153,8 @@ echo "===== [4/6] Setting up load generation scripts ====="
 apt install -y stress
 
 echo "Downloading load scripts..."
-wget -q -P /usr/local/bin/ https://raw.githubusercontent.com/muminbashir/devops_monitoring/refs/heads/main/load.sh
-wget -q -P /usr/local/bin/ https://raw.githubusercontent.com/muminbashir/devops_monitoring/refs/heads/main/generate_multi_logs.sh
+wget -q -P /usr/local/bin/ https://raw.githubusercontent.com/muminbashir/devops-monitoring/refs/heads/main/load.sh
+wget -q -P /usr/local/bin/ https://raw.githubusercontent.com/muminbashir/devops-monitoring/refs/heads/main/generate_multi_logs.sh
 
 chmod +x /usr/local/bin/load.sh /usr/local/bin/generate_multi_logs.sh
 
